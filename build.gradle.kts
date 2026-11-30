@@ -114,7 +114,7 @@ dependencies {
         // TextMate-подсветка для .bsl/.os
         bundledPlugin("org.jetbrains.plugins.textmate")
         // LSP-клиент
-        plugin("com.redhat.devtools.lsp4ij:0.20.1")
+        plugin("com.redhat.devtools.lsp4ij:0.30.1")
 
         pluginVerifier()
         zipSigner()

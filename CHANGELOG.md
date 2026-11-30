@@ -4,6 +4,14 @@
 
 ## [Unreleased]
 
+### Added
+
+- Linked editing of the ranges the BSL Language Server links (e.g. a local variable's declaration and uses), available after turning it on in `Settings | Editor | General | Smart Keys | Language Servers`.
+
+### Changed
+
+- LSP4IJ updated from 0.20.1 to 0.30.1: more reliable pull diagnostics, formatting of documents without an open editor, asynchronous completion documentation, inlay hint settings in `Settings | Editor | Inlay Hints`, and fixes for UI freezes.
+
 ## [0.3.0] - 2026-07-08
 
 ### Added
